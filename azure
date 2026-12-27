@@ -1,0 +1,3 @@
+git stash list 
+Git stash clear -->to clear the list data won't delete here
+git stash apply --->to get the tempo remove data
